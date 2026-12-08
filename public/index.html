@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Solana Pool Evidence</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <a href="/" class="brand">Pool Evidence</a>
+    <span>Solana mainnet</span>
+  </header>
+  <main>
+    <header class="heading">
+      <div>
+        <h1>Pool evidence</h1>
+        <p>Compare indexed market activity with finalized Solana account records.</p>
+      </div>
+      <button id="refresh">Refresh snapshot</button>
+    </header>
+    <p id="status" role="status">Loading pool data…</p>
+    <section id="result" hidden aria-label="Pool snapshot">
+      <dl class="metrics">
+        <div><dt>Pools in snapshot</dt><dd id="pool-count"></dd></div>
+        <div><dt>Accounts present</dt><dd id="present"></dd></div>
+        <div><dt>Finalized slot</dt><dd id="slot"></dd></div>
+      </dl>
+      <section class="review" aria-labelledby="review-title">
+        <header class="controls">
+          <div>
+            <h2 id="review-title">Trending pools</h2>
+            <p>Sort, filter, or open a pool to inspect its record.</p>
+            <a id="attribution" href="https://www.coingecko.com/en/api" hidden>Data by Coingecko API</a>
+          </div>
+          <div class="filters">
+            <label>Filter by pair or DEX<input type="search" id="query" placeholder="Search pools"></label>
+            <label>Sort by<select id="sort"><option value="liquidity">Liquidity</option><option value="volume">24h volume</option><option value="state">Account status</option></select></label>
+            <button id="export">Download snapshot</button>
+          </div>
+        </header>
+        <p id="match-count" aria-live="polite"></p>
+        <div class="rows" id="pools"></div>
+      </section>
+    </section>
+    <footer>
+      <span>Account presence records existence at the displayed slot.</span>
+    </footer>
+  </main>
+</body>
+</html>
