@@ -19,6 +19,11 @@ node --env-file=.env server.mjs
 
 The live server caches successful snapshots for one minute. To use a dedicated Solana node, set `SOLANA_RPC_URL` to a trusted mainnet URL. The CoinGecko credential is sent only to the configured CoinGecko API host. On deployment, set the environment variables server-side and use the host-assigned `PORT` and an appropriate `HOST`.
 
+## Hosting
+
+- **Netlify:** Import this repository. `netlify.toml` publishes `public/` and deploys `/api/snapshot` as a Netlify Function. Set `COINGECKO_API_KEY` and `COINGECKO_API_PLAN=pro` in Netlify's environment-variable settings with Functions access. Use `SOLANA_RPC_URL` only if replacing the default public Solana endpoint.
+- **Vercel:** This repository includes the static output and snapshot function configuration. Automatic Git deployments are disabled because Netlify is the production target. Keep the production CoinGecko credential in Netlify.
+
 ## How CoinGecko API is used
 
 CoinGecko provides the list of trending Solana pools, DEX attribution, liquidity, 24-hour volume, and optional transaction metrics. The dashboard derives its rows and sortable values from those records. Missing data is displayed as unavailable. Live views credit CoinGecko with a link. [CoinGecko on-chain data guide](https://www.coingecko.com/learn/how-to-pull-crypto-prices-from-dexs)
