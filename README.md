@@ -34,7 +34,7 @@ The server batches the indexed pool addresses in one Solana mainnet `getMultiple
 
 ## Long Tail submission
 
-Track **Analytics, Data & Media**. The project was built during the December 2026 build window. The [public demo](https://solana-pool-evidence.netlify.app/) runs on Netlify. The source is in the [public GitHub repository](https://github.com/firgisotya/solana-pool-evidence). Publishing a link-viewable video up to three minutes is pending. Submit this project in one track. The organizer also asks builders to share their work on X and tag `@coingecko_api` and `@superteam`. [Track rules](https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data) · [Builder Kit checklist](https://faint-thicket-5vqq.here.now/start/index.html)
+Track **Analytics, Data & Media**. The project was built during the December 2026 build window. The [public demo](https://solana-pool-evidence.netlify.app/) runs on Netlify. The source is in the [public GitHub repository](https://github.com/firgisotya/solana-pool-evidence). The [53-second video on X](https://x.com/ferialtienzy/status/2130191848694276275) shows how to compare pool activity, inspect a program owner and export the snapshot. [Track rules](https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data) · [Builder Kit checklist](https://faint-thicket-5vqq.here.now/start/index.html)
 
 Host tests cover simulated provider responses. The live browser check used the CoinGecko Analyst key and returned 20 pools. Solana RPC reported that all 20 accounts existed at finalized slot 478854835. The desktop and mobile views showed the same data, filtering exposed the selected pool's owner program and explorer link, and the downloaded JSON matched the snapshot.
 
